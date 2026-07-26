@@ -9,7 +9,7 @@ const meta: Meta<typeof Button> = {
     docs: {
       description: {
         component:
-          "Button components used across the interface to ensure consistency in interaction, appearance, and behavior. Includes primary, secondary, and tertiary styles with default, hover, and disabled states.",
+          "This page documents the button components used across the interface to ensure consistency in interaction, appearance, and behavior. It includes primary and secondary button styles along with their various states—default, hover and disabled. Buttons are designed to be accessible and responsive, with clearly defined sizes, color themes, and icon support.",
       },
     },
   },
